@@ -1,0 +1,22 @@
+{
+  "name": "cynergis-marketplace",
+  "owner": {
+    "name": "Cynergis",
+    "url": "https://github.com/Cynergis"
+  },
+  "metadata": {
+    "description": "Claude plugins built by Cynergis.ai",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "outlook-draft-builder",
+      "source": "./plugins/outlook-draft-builder",
+      "description": "Turns one email or a list of emails into clickable links that open each one in Outlook for Mac, ready to review and send.",
+      "version": "0.2.0",
+      "author": { "name": "Chiheb Dkhil" },
+      "category": "productivity",
+      "keywords": ["outlook", "email", "drafts", "mac"]
+    }
+  ]
+}
