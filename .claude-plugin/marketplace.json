@@ -12,11 +12,19 @@
     {
       "name": "outlook-draft-builder",
       "source": "./plugins/outlook-draft-builder",
-      "description": "Turns one email or a list of emails into clickable links that open each one in Outlook for Mac, ready to review and send.",
-      "version": "0.2.0",
-      "author": { "name": "Chiheb Dkhil" },
+      "description": "Turns emails and meetings into clickable links that open them in Outlook, filled in and ready to review and send.",
+      "version": "0.3.0",
+      "author": {
+        "name": "Chiheb Dkhil"
+      },
       "category": "productivity",
-      "keywords": ["outlook", "email", "drafts", "mac"]
+      "keywords": [
+        "outlook",
+        "email",
+        "meeting",
+        "calendar",
+        "mac"
+      ]
     }
   ]
 }

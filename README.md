@@ -17,7 +17,7 @@ In Claude Code:
 
 | Plugin | What it does |
 |---|---|
-| [outlook-draft-builder](plugins/outlook-draft-builder) | Turns one email or a list of emails into links that open each one in Outlook for Mac, filled in and ready to review and send. |
+| [outlook-draft-builder](plugins/outlook-draft-builder) | Turns emails and meeting invites into links that open them in Outlook, filled in and ready to review and send. |
 
 ## Adding a plugin
 

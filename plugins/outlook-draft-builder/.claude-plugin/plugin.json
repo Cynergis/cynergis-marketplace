@@ -1,9 +1,16 @@
 {
   "name": "outlook-draft-builder",
-  "version": "0.2.0",
-  "description": "Turns one email or a list of emails (recipient, subject, body) into clickable links that open each one in Outlook for Mac, ready to review and send.",
+  "version": "0.3.0",
+  "description": "Turns emails and meetings (recipients, subject, body, date and time) into clickable links: emails open in Outlook for Mac, meetings open a filled-in Outlook invite, ready to review and send.",
   "author": {
     "name": "Chiheb Dkhil"
   },
-  "keywords": ["outlook", "email", "drafts", "emltpl", "mac"]
+  "keywords": [
+    "outlook",
+    "email",
+    "meeting",
+    "calendar",
+    "invite",
+    "mac"
+  ]
 }
