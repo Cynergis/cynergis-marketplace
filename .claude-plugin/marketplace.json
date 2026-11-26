@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Claude plugins built by Cynergis.ai",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "plugins": [
     {
@@ -24,6 +24,24 @@
         "meeting",
         "calendar",
         "mac"
+      ]
+    },
+    {
+      "name": "maturity-ledger",
+      "source": "./plugins/maturity-ledger",
+      "description": "Runs AI in the SDLC maturity assessments in the Maturity Ledger by Cynergis: say \"Hi Ledger\" to start, set up the assessment, walk the eight-week journey, process interviews into proposed scores, prepare Outlook emails and invites, and close out gaps, readiness and recommendations.",
+      "version": "0.3.0",
+      "author": {
+        "name": "Chiheb Dkhil"
+      },
+      "category": "productivity",
+      "keywords": [
+        "maturity-ledger",
+        "ai-sdlc",
+        "maturity-assessment",
+        "mvr",
+        "consulting",
+        "outlook"
       ]
     }
   ]

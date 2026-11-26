@@ -1,0 +1,15 @@
+{
+  "name": "maturity-ledger",
+  "version": "0.3.0",
+  "description": "Drives AI in the SDLC maturity assessments in the Maturity Ledger by Cynergis: sets up the assessment, walks the eight-week journey, processes interviews into proposed scores, closes out gaps, readiness and recommendations, and prepares emails and invites to open in Outlook, and answers questions about the method and the tool.",
+  "author": {
+    "name": "Chiheb Dkhil"
+  },
+  "keywords": [
+    "maturity-ledger",
+    "ai-sdlc",
+    "maturity-assessment",
+    "mvr",
+    "consulting"
+  ]
+}
